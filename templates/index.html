@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">HOME PAGE</h2>
+
+    <div>
+        <a href="{{ url_for('login') }}">Login</a>
+        <a href="{{ url_for('signup') }}">Signup</a>
+
+    </div>
+</nav>
+
+<div class="hero">
+
+    <div class="text">
+        <h1>WELCOME TO PGSN SOFT TECH</h1>
+    </div>
+
+</div>
+
+</body>
+</html>
